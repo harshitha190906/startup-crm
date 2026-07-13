@@ -121,7 +121,7 @@ app.use(morgan(ENV === 'production' ? 'combined' : 'dev'));
  * header (JWT bearer token) on cross-origin requests.
  */
 const buildAllowedOrigins = () => {
-  const origins = ['https://your-app.vercel.app'];
+  const origins = ['https://startup-crm-lite-jet.vercel.app'];
 
   if (process.env.FRONTEND_URL) {
     process.env.FRONTEND_URL.split(',').forEach((o) => origins.push(o.trim()));
